@@ -17,7 +17,7 @@
 - rvest https://github.com/tidyverse/rvest/pull/257
 - stringr https://github.com/tidyverse/stringr/pull/317
 - tibble https://github.com/tidyverse/tibble/pull/674
-- tidyr (not neeeded)
+- tidyr (not needed)
 - tidyverse https://github.com/tidyverse/tidyverse/pull/201
 - dbplyr https://github.com/tidyverse/dbplyr/pull/374
 - dtplyr https://github.com/tidyverse/dtplyr/pull/119
