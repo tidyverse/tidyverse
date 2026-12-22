@@ -116,6 +116,10 @@ tidyverse_deps <- function(recursive = FALSE, repos = getOption("repos")) {
   tool_pkgs <- c("cli", "rstudioapi")
   pkg_deps <- setdiff(pkg_deps, tool_pkgs)
 
+  # Dependencies may be missing from `pkgs` (e.g. filtered by R version or repo)
+  pkg_deps <- as.character(pkg_deps)
+  pkg_deps <- pkg_deps[pkg_deps %in% rownames(pkgs)]
+
   cran_version <- lapply(pkgs[pkg_deps, "Version"], package_version)
   local_version <- lapply(pkg_deps, safe_package_version)
 
@@ -133,6 +137,6 @@ safe_package_version <- function(pkg) {
   if (rlang::is_installed(pkg)) {
     utils::packageVersion(pkg)
   } else {
-    0
+    numeric_version("0")
   }
 }

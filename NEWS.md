@@ -1,5 +1,6 @@
 # tidyverse (development version)
 
+* `tidyverse_deps()` no longer errors when a dependency is absent from `available.packages()` (#349).
 * Drop modelr since it's superseded.
 * tidyverse now requires R 4.1.0.
 
